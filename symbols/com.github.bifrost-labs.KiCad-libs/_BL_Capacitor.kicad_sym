@@ -771,7 +771,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://product.samsungsem.com/resources/file/product-catalog/MLCC_2512.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/28548/vjw1bcbascomseries.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1669,7 +1669,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8770987757659807744-C1549.pdf?response-content-disposition=attachment%3B%20filename%3DC1549.pdf%3B%20filename%2A%3DUTF-8%27%27C1549.pdf&x-oss-date=20261202T044928Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6CCE%2BqAtYlT2fPZUGvUqlQgPv0etqrNkzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qZNZy0kK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWgpsCl5F96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIwI0CKaKWD5sagAE%2FDwyzf51Pr41Pzl0E7y9rOWYPLaHiIqvmFVO%2Boqp9iNg%2Bky%2BDr9jsyxURyBQO%2B57yKxd9riqlcN6iT%2FhgDKDkEvjazfGNyLIEEzquGE9IpexX3JgB0O8mGm77bJgJj1HBXMxnIIATAEdp0PU4icVkBFKZUSR0Y6FpgEBkaXFOHyAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.Nc7XP4XVrn12RMeNTu2r2Yofq%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=858e4a69d5dcb36c8167e8885b9724ab14721ede7e5e043d9429e395b92c3bb6"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C1549.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
