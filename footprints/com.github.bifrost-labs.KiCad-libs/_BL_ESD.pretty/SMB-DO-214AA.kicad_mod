@@ -7,7 +7,7 @@
 	(property "Reference" "REF**"
 		(at -1.3 -2.55 0)
 		(layer "F.SilkS")
-		(uuid "800c228e-e55a-4c2c-8bda-a188422d4005")
+		(uuid "f05098ca-c8f2-4709-bb69-48a6291aaa69")
 		(effects
 			(font
 				(size 0.5 0.5)
@@ -18,7 +18,7 @@
 	(property "Value" "SMB-DO-214AA"
 		(at 0 2.6 0)
 		(layer "F.Fab")
-		(uuid "6c3231c4-f92b-407e-aa76-97bdaf0df13a")
+		(uuid "39594c6c-ee81-4fa5-8d44-812b2d3d786e")
 		(effects
 			(font
 				(size 0.5 0.5)
@@ -31,7 +31,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a8f15d7f-9a1c-4d3a-8019-ce3c02479873")
+		(uuid "984e2b12-9e49-49a4-b303-f4cb0694a859")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -44,7 +44,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1aadca25-eeca-4986-9fd1-47c8749c8d1d")
+		(uuid "8692ef1d-a5bc-466d-b77d-0dd258a30f3f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -211,15 +211,15 @@
 		(uuid "104739ff-07e2-4671-a5de-042bad9ff12f")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3RD_PARTY}/3dmodels/com.github.bifrost-labs.KiCad-libs/D_SMA-DO-214AC.stp"
+	(model "${KICAD10_3RD_PARTY}/3dmodels/com.github.bifrost-labs.KiCad-libs/D_SMB_DO-214AA.STEP"
 		(offset
-			(xyz 0 0 1.25)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -90 -0 -0)
+			(xyz -0 -0 -0)
 		)
 	)
 )

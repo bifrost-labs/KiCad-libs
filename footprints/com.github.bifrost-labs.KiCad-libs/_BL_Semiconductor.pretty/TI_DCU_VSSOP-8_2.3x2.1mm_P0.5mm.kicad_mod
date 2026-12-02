@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 0 -2.1 0)
 		(layer "F.SilkS")
-		(uuid "aa334807-d43d-4df3-873f-79a7cbddffce")
+		(uuid "b9589d36-aae8-4a55-90e0-16cbcb829b3a")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 	(property "Value" "DCU_VSSOP-8_2.3x2.1mm_P0.5mm"
 		(at 0 1.95 0)
 		(layer "F.Fab")
-		(uuid "1a0408db-5ae4-4acf-a131-fa58d536f84e")
+		(uuid "404d9dd0-4c88-440f-a366-8e754b129dd4")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d28a8bb8-e444-40ae-9351-9505b2adccee")
+		(uuid "a4b1dfb1-c207-4d24-a9fa-8886991dd9be")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "39e1b895-e559-493d-b9b7-92363a86f2e2")
+		(uuid "53b05058-83b6-4bc5-a2bb-452b55880efc")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -59,7 +59,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "c60faf63-4003-438c-bd2d-24b422693a38")
+		(uuid "10bfdc78-d8ac-4a14-b59d-7173ce55d60d")
 	)
 	(fp_line
 		(start 1.26 1.185)
@@ -69,7 +69,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "68f06749-0917-4466-8680-b5a6139bf725")
+		(uuid "0d69495c-a34a-4992-a574-e990308f2274")
 	)
 	(fp_poly
 		(pts
@@ -81,7 +81,7 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "0b4f79bb-63f5-4358-ada4-9fbafd14abb1")
+		(uuid "dd87cf92-8f88-465a-ac5c-475ab7473c6f")
 	)
 	(fp_line
 		(start -2.28 -1.18)
@@ -91,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "70c51eb8-bbd7-4051-b54c-ed2f039f2327")
+		(uuid "9458addf-2d67-4242-87bd-eead72d2b98b")
 	)
 	(fp_line
 		(start -2.28 1.18)
@@ -101,7 +101,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "d061b478-5e8b-40f6-a64a-b1e85d09e93d")
+		(uuid "71482c64-df02-415e-bf71-ca679ffcd0f5")
 	)
 	(fp_line
 		(start -1.4 -1.25)
@@ -111,7 +111,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "195b9bb3-3180-43ca-9d80-f396c79d7678")
+		(uuid "934553e4-f9b0-49ee-b56e-5c7ea46fcb0d")
 	)
 	(fp_line
 		(start -1.4 -1.18)
@@ -121,7 +121,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "0f9d9baa-722f-40d4-8483-6f29567f0fb8")
+		(uuid "ee54f7b9-e519-4aff-9997-b1e0bc693e27")
 	)
 	(fp_line
 		(start -1.4 1.18)
@@ -131,7 +131,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "91bcb221-7627-4d09-a3eb-427078c3d089")
+		(uuid "1156f033-f5d7-4696-b4c8-b031d591eb1a")
 	)
 	(fp_line
 		(start -1.4 1.25)
@@ -141,7 +141,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "93399ba4-884f-4dcf-a562-b8a62fe30d8c")
+		(uuid "86700b68-e57a-4711-9a75-0f02902e1ed9")
 	)
 	(fp_line
 		(start 1.4 -1.25)
@@ -151,7 +151,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "75b89c41-8160-4af0-944a-df65c1418512")
+		(uuid "321bef15-a2c7-4fa0-9663-3d430a803ff2")
 	)
 	(fp_line
 		(start 1.4 -1.18)
@@ -161,7 +161,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "e70104dc-fc6f-4e10-9b3a-d601cab24ddd")
+		(uuid "480b795f-35be-452d-92b9-15a8ae6cd88e")
 	)
 	(fp_line
 		(start 1.4 1.18)
@@ -171,7 +171,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "d38b7c46-95c0-4dff-9013-bf871a00875a")
+		(uuid "ffaebc8b-756f-4094-b4c4-3fb742520c46")
 	)
 	(fp_line
 		(start 1.4 1.25)
@@ -181,7 +181,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "7d2833e7-2af9-4406-a50b-f2b43804c125")
+		(uuid "85722d12-0370-410a-a504-36d481eec327")
 	)
 	(fp_line
 		(start 2.28 -1.18)
@@ -191,7 +191,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "beacdf60-aed9-4340-bae2-38e7a3db4a5d")
+		(uuid "e1dd4f74-5a60-40e3-9461-08cc41503407")
 	)
 	(fp_line
 		(start 2.28 1.18)
@@ -201,7 +201,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "1739e62f-c242-4844-a5f9-26fc5c441065")
+		(uuid "fd402267-dab4-4cbb-8af7-070f3c38c0b3")
 	)
 	(fp_poly
 		(pts
@@ -213,12 +213,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "bed01163-184e-472e-9ceb-a4193a60fc71")
+		(uuid "cc41603d-5433-4a4b-ab00-0486cfa8a518")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "c2b5232d-1b13-4b1a-958a-6292ed9acde5")
+		(uuid "b14ed87e-e33a-4081-996a-bfe273ee5cd6")
 		(effects
 			(font
 				(size 0.57 0.57)
@@ -231,59 +231,59 @@
 		(size 0.85 0.3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
-		(uuid "6221d770-ae6e-4f1d-aaa4-a83e27f75bae")
+		(uuid "0a031e3b-d151-4fd1-9752-e601a1561763")
 	)
 	(pad "2" smd roundrect
 		(at -1.55 -0.25)
 		(size 0.85 0.3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
-		(uuid "7a606a72-fec5-409b-8219-0f41e1d0578f")
+		(uuid "fd01a95a-a2ed-4f8a-8ba8-08d54b0c2b37")
 	)
 	(pad "3" smd roundrect
 		(at -1.55 0.25)
 		(size 0.85 0.3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
-		(uuid "1c2eb30d-0016-44c7-8789-d3f9d440a04f")
+		(uuid "fa590f67-dac0-4772-8061-63d5a28dc4ad")
 	)
 	(pad "4" smd roundrect
 		(at -1.55 0.75)
 		(size 0.85 0.3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
-		(uuid "4450149c-0bea-4b97-9b72-d30ee9ef461f")
+		(uuid "24d33543-7dff-4205-8f97-28646e5787d3")
 	)
 	(pad "5" smd roundrect
 		(at 1.55 0.75)
 		(size 0.85 0.3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
-		(uuid "77f40486-d953-4e44-91cd-b107867a5337")
+		(uuid "f2b273ba-a594-4a16-a615-41f5df197d1b")
 	)
 	(pad "6" smd roundrect
 		(at 1.55 0.25)
 		(size 0.85 0.3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
-		(uuid "28972d11-0838-4fd2-a1ba-b66d865e60ba")
+		(uuid "d83e1bb5-79c7-44f3-8aa9-73611fbd9b07")
 	)
 	(pad "7" smd roundrect
 		(at 1.55 -0.25)
 		(size 0.85 0.3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
-		(uuid "73d6a660-4cba-4eca-99ab-23292864aff4")
+		(uuid "17eff3d2-5f30-4ca1-b5c5-b08f9a037d5e")
 	)
 	(pad "8" smd roundrect
 		(at 1.55 -0.75)
 		(size 0.85 0.3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
-		(uuid "4794d98b-d523-4535-86b0-490fcba00292")
+		(uuid "5f746bb3-4168-465a-b3bc-150f894f6737")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3RD_PARTY}/3dmodels/com.github.bifrost-labs.KiCad-libs/VSSOP-8_2.3x2mm_P0.5mm.step"
+	(model "${KICAD10_3RD_PARTY}/3dmodels/com.github.bifrost-labs.KiCad-libs/VSSOP-8_2.3x2.1mm_P0.5mm.step"
 		(offset
 			(xyz 0 0 0)
 		)
