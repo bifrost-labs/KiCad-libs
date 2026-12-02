@@ -46,7 +46,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8639582106218377216-C2297.pdf?response-content-disposition=attachment%3B%20filename%3DC2297.pdf%3B%20filename%2A%3DUTF-8%27%27C2297.pdf&x-oss-date=20261202T061247Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6LvJs%2FHmKdFhYCqbUPU0zI4XvgeiKr5gzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qegdgk8K557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWpqD0lRl96HD0eS19jklBdzSlusJRAJJUVBflCeKEaRNSAd3WGhEfM2%2BBt4QT30w5N2u00S8OSMIdItsD6KWD5sagAFDA3KC4NbxmrDo7yGVi6PUFAd5WwDBAXUwMCOrKNKxaDjIoTU4IatygFJ%2FLzu3uxy0FA2qPpARJSVrDVM9dadIDbdJgbVRTb26CslbVMx5BF8Zg4yXRimoOd1yEmR8xAEQr8j4jPj3tx2eMGszjR6IA9Z%2FX5AdmDq24VwE368yRCAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaZmusuxd2BAoee72mRw2goRa%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b8f43c9abc70af8434ee96bdac2c45c4c3e9fc0a6a09525e90b06620b0496508"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2297.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -145,7 +145,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "LED diode green"
+		(property "ki_keywords" "LED diode"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -313,7 +313,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8763907065041293312-C2286.pdf?response-content-disposition=attachment%3B%20filename%3DC2286.pdf%3B%20filename%2A%3DUTF-8%27%27C2286.pdf&x-oss-date=20261202T062257Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HbLfjZo4VCg7OhQ0D5gjUmPtYUqKTKizz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qYlH2EwK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWoppwstqUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIiKGS1aKWD5sagAGBn7Kv%2FtKFuyyRNAue4isTCl0nZYErDsVfPsAg5EdeycUfhbOaguewV%2BYT7d4D4X6dXOaJoPQ0vZGpxd%2BL9EVk%2FbXVDsZa9TSsLn8ACn70dJpvtsGR3aXAAX%2BzaMk4XSXVSJ2A3relbfxzxI%2BHrODbllATEycxzlIGDb4SR%2B3miSAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbnfBmNZc4qJAfHf5s2Y8Gaai%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=f53cf9ebef29b330b2bad50925746b987ea79ea9f41fc04d95b4964db45fd9d1"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2286.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -412,7 +412,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "LED diode yellow"
+		(property "ki_keywords" "LED diode"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -580,7 +580,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8579709195035607040-C2296.pdf?response-content-disposition=attachment%3B%20filename%3DC2296.pdf%3B%20filename%2A%3DUTF-8%27%27C2296.pdf&x-oss-date=20261202T062255Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6HbLfjZo4VCg7OhQ0D5gjUmPtYUqKTKizz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qYlH2EwK557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWoppwstqUJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkIiKGS1aKWD5sagAGBn7Kv%2FtKFuyyRNAue4isTCl0nZYErDsVfPsAg5EdeycUfhbOaguewV%2BYT7d4D4X6dXOaJoPQ0vZGpxd%2BL9EVk%2FbXVDsZa9TSsLn8ACn70dJpvtsGR3aXAAX%2BzaMk4XSXVSJ2A3relbfxzxI%2BHrODbllATEycxzlIGDb4SR%2B3miSAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbnfBmNZc4qJAfHf5s2Y8Gaai%2F20261202%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=4f5f2a6b6b189e64767759939115869d0ee1a18c250e6f37c5107063ac8d19f7"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2296.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -679,7 +679,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "LED diode yellow"
+		(property "ki_keywords" "LED diode"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
