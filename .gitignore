@@ -15,6 +15,7 @@
 /symbols/*
 !/symbols/com.github.bifrost-labs.KiCad-libs/
 
+.DS_Store
 .history/
 *.bak
 *.kicad_*.lck
