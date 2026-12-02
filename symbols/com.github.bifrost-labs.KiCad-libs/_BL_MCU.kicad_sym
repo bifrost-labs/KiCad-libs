@@ -2522,7 +2522,7 @@
 				(alternate "RCC_OSC32_OUT" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -15.24 27.94 0)
+				(at -15.24 25.4 0)
 				(length 2.54)
 				(name "PH0"
 					(effects
@@ -2541,7 +2541,7 @@
 				(alternate "RCC_OSC_IN" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -15.24 25.4 0)
+				(at -15.24 22.86 0)
 				(length 2.54)
 				(name "PH1"
 					(effects
@@ -3517,7 +3517,7 @@
 				(alternate "USART1_RX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -15.24 22.86 0)
+				(at -15.24 30.48 0)
 				(length 2.54)
 				(name "PH3-BOOT0"
 					(effects
@@ -3864,7 +3864,7 @@
 				(alternate "RCC_OSC32_OUT" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -15.24 27.94 0)
+				(at -15.24 25.4 0)
 				(length 2.54)
 				(name "PH0"
 					(effects
@@ -3883,7 +3883,7 @@
 				(alternate "RCC_OSC_IN" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -15.24 25.4 0)
+				(at -15.24 22.86 0)
 				(length 2.54)
 				(name "PH1"
 					(effects
@@ -4859,7 +4859,7 @@
 				(alternate "USART1_RX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -15.24 22.86 0)
+				(at -15.24 30.48 0)
 				(length 2.54)
 				(name "PH3-BOOT0"
 					(effects
@@ -5206,7 +5206,7 @@
 				(alternate "RCC_OSC32_OUT" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -15.24 27.94 0)
+				(at -15.24 25.4 0)
 				(length 2.54)
 				(name "PH0"
 					(effects
@@ -5225,7 +5225,7 @@
 				(alternate "RCC_OSC_IN" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -15.24 25.4 0)
+				(at -15.24 22.86 0)
 				(length 2.54)
 				(name "PH1"
 					(effects
@@ -6201,7 +6201,7 @@
 				(alternate "USART1_RX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -15.24 22.86 0)
+				(at -15.24 30.48 0)
 				(length 2.54)
 				(name "PH3-BOOT0"
 					(effects
